@@ -1,0 +1,16 @@
+*{box-sizing:border-box}
+html{background:#120e1b;color:#fbf3e5;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"Noto Sans KR","Malgun Gothic",sans-serif;padding:0 max(20px,env(safe-area-inset-right)) env(safe-area-inset-bottom) max(20px,env(safe-area-inset-left))}
+header,main{max-width:960px;margin-inline:auto}
+header{padding:clamp(56px,12vw,112px) 0 clamp(36px,6vw,64px)}
+h1{font:700 clamp(38px,9vw,76px)/1.15 "Noto Serif KR","Batang",serif;margin:0;word-break:keep-all}
+header p{margin:10px 0 28px;color:#b9b3c6;font-size:16px}
+header a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:#e0a63a;color:#1d150a;font-weight:700;text-decoration:none;border-radius:6px}
+ol{list-style:none;margin:0;padding:0 0 72px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:28px 20px}
+li a{display:block;color:inherit;text-decoration:none}
+li img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;background:#241d30}
+li span{display:flex;align-items:baseline;gap:10px;padding-top:12px;font-size:18px}
+li b{font-weight:500;color:#b9b3c6}
+li small{margin-left:auto;color:#e0a63a;font-size:14px}
+a:focus-visible{outline:2px solid #e0a63a;outline-offset:4px}
+@media(max-width:620px){ol{gap:18px}li a{display:grid;grid-template-columns:128px 1fr;gap:16px;align-items:center}li span{padding:0;flex-wrap:wrap}li small{margin:0;flex-basis:100%}}
